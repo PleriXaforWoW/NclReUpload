@@ -1,4 +1,4 @@
-<img width="1168" height="751" alt="image" src="https://github.com/user-attachments/assets/da8c36d7-7491-4837-b8c6-9c545d4da129" />由于奇异搞笑的911q2w3e1q一直使用DoubaoAI制作狗屎Mc:Java启动器
+由于奇异搞笑的911q2w3e1q一直使用DoubaoAI制作狗屎Mc:Java启动器
 我使用GPT6.1Sol对其源码分析漏洞
 在我向他发送文件后
 
